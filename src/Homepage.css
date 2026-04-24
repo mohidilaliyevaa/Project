@@ -1,0 +1,38 @@
+
+ #cant{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 75px;
+    gap: 100px;
+}
+#id1{
+   font-size: 50px; 
+   font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+ 
+ #id2{
+    font-size: 40px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+ 
+ .container2{
+    display: flex;
+    flex-direction: column;
+}
+ .container3{
+    margin-top: 20px;
+    text-align: left;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.container4{
+    margin-top: 100px;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+.div{
+    text-align: left;
+}
