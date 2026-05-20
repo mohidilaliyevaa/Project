@@ -7,6 +7,9 @@ import Project3 from './Project3';
 import Project3Appxxx from './Project3App';
 // import Project3App from './Project3App';
 import Contact from './Contact';
+import CurrencyConverterApp from './ConventorApp';
+import TranslateApp from './translateApp';
+import TranslateApppp from './translateApp';
 
 
 
@@ -24,6 +27,10 @@ return (
     <Link to="/Project" style={{marginRight:'50px',color:'blue', textDecoration:'none'}}>Project_1</Link>
     <Link to="/Project2" style={{marginRight:'50px',color:'blue', textDecoration:'none'}}>Project_2</Link>
     <Link to="/Project3" style={{marginRight:'50px',color:'blue', textDecoration:'none'}}>Project_3</Link>
+    <Link to="/CurrencyConverter" style={{marginRight:'50px',color:'blue', textDecoration:'none'}}>Project_4</Link>
+    <Link to="/Translator" style={{marginRight:'50px',color:'blue', textDecoration:'none'}}>Project_5</Link>
+    
+
 
   </nav>
   <div style={{padding:'20px'}}>
@@ -34,6 +41,11 @@ return (
      <Route path="/Project" element={<ProjectApp />} />
      <Route path="/Project2" element={<Project2App/>}/>
      <Route path="/Project3" element={<Project3Appxxx/>}/>
+     <Route path="/CurrencyConverter" element={<CurrencyConverterApp/>}/>
+     <Route path="/Translator" element={<TranslateApppp />}/>
+
+
+
 
 
 
